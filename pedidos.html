@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="description" content="Pide a domicilio de Paleta Culinaria Habana directo por WhatsApp." />
+<title>Pedidos — Paleta Culinaria Habana</title>
+<link rel="icon" href="https://res.cloudinary.com/dsqjvn7xw/image/upload/v1773032989/Logo_Culinario_Paleta_Web_zppiqd.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+
+<header class="navbar scrolled" id="navbar">
+  <div class="nav-inner">
+    <a href="/index.html" class="nav-logo">
+      <img src="https://res.cloudinary.com/dsqjvn7xw/image/upload/v1773032989/Logo_Culinario_Paleta_Web_zppiqd.png" alt="logo" />
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="/index.html">Inicio</a>
+      <a href="/menu.html">Menú</a>
+      <a href="/index.html#resenas">Reseñas</a>
+      <a href="/index.html#ubicacion">Ubicación</a>
+      <a href="/pedidos.html" class="active">Pedidos</a>
+    </nav>
+    <button class="btn btn-primary nav-cta" id="openCart">Carrito (<span id="cartCount">0</span>)</button>
+    <button class="nav-toggle" id="navToggle" aria-label="menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="container">
+    <span class="eyebrow reveal">Pedidos a Domicilio</span>
+    <h1 class="reveal">Tu mesa, donde tú estés</h1>
+    <p class="reveal">Selecciona tus platos favoritos y completa tu pedido por WhatsApp.</p>
+  </div>
+</section>
+
+<section class="section pedidos-layout">
+  <div class="container grid-2">
+    <div>
+      <div class="filters" id="filters">
+        <button class="chip active" data-cat="all">Todos</button>
+        <button class="chip" data-cat="entradas">Entradas</button>
+        <button class="chip" data-cat="fuertes">Platos Fuertes</button>
+        <button class="chip" data-cat="burgers">Hamburguesas</button>
+        <button class="chip" data-cat="pizzas">Pizzas</button>
+        <button class="chip" data-cat="bebidas">Bebidas</button>
+        <button class="chip" data-cat="postres">Postres</button>
+      </div>
+      <div class="cards-grid compact" id="orderGrid"></div>
+    </div>
+
+    <aside class="cart-panel" id="cartPanel">
+      <h3>Tu Pedido</h3>
+      <div id="cartItems" class="cart-items"><p class="empty">El carrito está vacío.</p></div>
+      <div class="cart-total"><span>Total</span><strong id="cartTotal">$0</strong></div>
+
+      <form id="orderForm" class="order-form">
+        <input type="text" id="name" placeholder="Nombre completo" required />
+        <input type="text" id="address" placeholder="Dirección de entrega" required />
+        <input type="tel" id="phone" placeholder="Teléfono" required />
+        <textarea id="notes" placeholder="Notas adicionales (opcional)"></textarea>
+        <button type="submit" class="btn btn-primary block">REALIZAR PEDIDO</button>
+      </form>
+    </aside>
+  </div>
+</section>
+
+<!-- MOBILE CART DRAWER -->
+<div class="cart-drawer" id="cartDrawer">
+  <div class="drawer-inner">
+    <button class="drawer-close" id="closeCart">✕</button>
+    <h3>Tu Pedido</h3>
+    <div id="cartItemsMobile" class="cart-items"><p class="empty">El carrito está vacío.</p></div>
+    <div class="cart-total"><span>Total</span><strong id="cartTotalMobile">$0</strong></div>
+    <a href="#orderForm" class="btn btn-primary block" id="goCheckout">Ir al Pago</a>
+  </div>
+</div>
+
+<footer class="footer"><div class="copy">© 2026 Paleta Culinaria Habana</div></footer>
+
+<button id="toTop" class="to-top" aria-label="Volver arriba">↑</button>
+
+<script src="/js/main.js"></script>
+<script src="/js/menu.js"></script>
+<script src="/js/pedidos.js"></script>
+</body>
+</html>

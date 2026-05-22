@@ -1,0 +1,7 @@
+{
+  "name": "paleta-culinaria-habana",
+  "private": true,
+  "scripts": {
+    "build": "mkdir -p dist && cp index.html menu.html pedidos.html dist/ && cp -r css js dist/"
+  }
+}

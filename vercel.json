@@ -1,0 +1,4 @@
+{
+  "buildCommand": "mkdir -p dist && cp index.html menu.html pedidos.html dist/ && cp -r css js dist/",
+  "outputDirectory": "dist"
+}
